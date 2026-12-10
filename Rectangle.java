@@ -42,13 +42,11 @@ public class  Rectangle extends shape {
         }
     }
 
-    @Override
     public double calculateArea()
     {
         return height * width;
     }
 
-    @Override
     public double calculateCircumference()
     {
         return 2 * (height + width);

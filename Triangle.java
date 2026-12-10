@@ -5,7 +5,7 @@ public class Triangle extends shape {
     public Triangle(double height, double base)
     {
         setBase(base);
-        setBase(height);
+     setHeight(height);
 
     }
 

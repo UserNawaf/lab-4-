@@ -40,14 +40,12 @@ public class Triangle extends shape {
         }
     }
 
-    @Override
     public double calculateArea()
     {
         return (base * height) / 2;
     }
 
 
-    @Override
     public double calculateCircumference()
     {
         return 3 * base;
